@@ -1,0 +1,14 @@
+#!/bin/sh
+
+APK="/usr/share/terra-package-installer/TerraPackageInstaller.apk"
+
+if ! command -v adb >/dev/null 2>&1; then
+    echo "ADB n'est pas installé."
+    echo "Installe-le avec : sudo apt install adb"
+    exit 1
+fi
+
+adb start-server
+adb install -r "$APK"
+
+echo "Installation terminée."

@@ -1,0 +1,27 @@
+#!/bin/sh
+set -e
+
+BASE="/opt/terra-slitaz"
+ROOTFS="$BASE/rootfs"
+
+mkdir -p "$BASE/bin" "$BASE/config" "$BASE/desktop"
+
+if [ -x "$ROOTFS/bin/sh" ]; then
+    if [ ! -e "$ROOTFS/root/.jwmrc" ]; then
+        mkdir -p "$ROOTFS/root"
+        cp "$BASE/rootfs-config/root/.jwmrc" "$ROOTFS/root/.jwmrc"
+    fi
+
+    if [ ! -x "$ROOTFS/usr/bin/jwm" ]; then
+        echo "Attention : JWM absent du rootfs SliTaz."
+    fi
+else
+    echo "Attention : rootfs SliTaz absent."
+fi
+
+ln -sf "$BASE/bin/terra-slitaz" /usr/local/bin/terra-slitaz
+
+echo "TerraLinux Outils installé."
+echo "Lancement : sudo terra-slitaz window"
+
+exit 0

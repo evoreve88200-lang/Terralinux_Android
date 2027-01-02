@@ -1,0 +1,40 @@
+<vector xmlns:android="http://android.com"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Corps noir -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M54,22 C41,22 35,34 35,48 C35,62 30,72 30,80 C30,85 40,87 54,87 C68,87 78,85 78,80 C78,72 73,62 73,48 C73,34 67,22 54,22 Z" />
+    <!-- Ventre blanc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 C45,44 41,54 41,67 C41,78 46,83 54,83 C62,83 67,78 67,67 C67,54 63,44 54,44 Z" />
+    <!-- Oeil gauche -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,33 A4,5 0 1,0 47,43 A4,5 0 1,0 47,33 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M48,36 A2,2.5 0 1,0 48,41 A2,2.5 0 1,0 48,36 Z" />
+    <!-- Oeil droit -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,33 A4,5 0 1,0 61,43 A4,5 0 1,0 61,33 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M60,36 A2,2.5 0 1,0 60,41 A2,2.5 0 1,0 60,36 Z" />
+    <!-- Bec jaune/orange -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M46,43 Q54,39 62,43 Q54,50 46,43 Z" />
+    <!-- Patte gauche -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M33,82 Q41,78 48,84 Q41,89 32,87 Z" />
+    <!-- Patte droite -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M75,82 Q67,78 60,84 Q67,89 76,87 Z" />
+</vector>

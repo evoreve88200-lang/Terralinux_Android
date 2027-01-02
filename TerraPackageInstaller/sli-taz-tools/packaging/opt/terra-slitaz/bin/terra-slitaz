@@ -1,0 +1,199 @@
+
+#!/usr/bin/env bash
+
+set -u
+
+BASE="/opt/terra-slitaz"
+CONFIG="$BASE/config/slitaz.conf"
+LOG="/var/log/terra-slitaz.log"
+
+header() {
+    clear 2>/dev/null || true
+    echo "======================================"
+    echo "       TERRA LINUX - SLITAZ"
+    echo "======================================"
+}
+
+log() {
+    echo "[$(date '+%F %T')] $*" | tee -a "$LOG"
+}
+
+load_config() {
+    if [[ -f "$CONFIG" ]]; then
+        source "$CONFIG"
+    fi
+
+    TERRA_SLITAZ_ROOTFS="${TERRA_SLITAZ_ROOTFS:-$BASE/rootfs}"
+    TERRA_SLITAZ_LOG="${TERRA_SLITAZ_LOG:-$LOG}"
+    SLITAZ_SESSION_CMD="${SLITAZ_SESSION_CMD:-xterm}"
+}
+
+require_root() {
+    if [[ $EUID -ne 0 ]]; then
+        echo "Cette commande nécessite root."
+        exit 1
+    fi
+}
+
+info() {
+    header
+    echo "Version : ${TERRA_SLITAZ_VERSION:-1.0}"
+    echo "Système hôte :"
+    uname -a
+    echo
+    echo "RootFS : $TERRA_SLITAZ_ROOTFS"
+
+    if [[ -x "$TERRA_SLITAZ_ROOTFS/bin/sh" ]]; then
+        echo "Environnement SliTaz : présent"
+    else
+        echo "Environnement SliTaz : absent"
+    fi
+}
+
+status() {
+    header
+
+    if [[ -x "$TERRA_SLITAZ_ROOTFS/bin/sh" ]]; then
+        echo "RootFS : disponible"
+    else
+        echo "RootFS : non installé"
+    fi
+
+    if command -v systemd-nspawn >/dev/null 2>&1; then
+        echo "Conteneur : disponible"
+    else
+        echo "Conteneur : absent"
+    fi
+
+    echo "Préparation automatique : activée"
+}
+
+prepare() {
+    header
+    require_root
+
+    mkdir -p "$TERRA_SLITAZ_ROOTFS"
+    mkdir -p "$(dirname "$LOG")"
+
+    log "Préparation de Terra SliTaz"
+
+    if ! command -v systemd-nspawn >/dev/null 2>&1; then
+        echo "systemd-nspawn est nécessaire."
+        echo "Installer : apt install systemd-container"
+        return 1
+    fi
+
+    if [[ ! -x "$TERRA_SLITAZ_ROOTFS/bin/sh" ]]; then
+        echo
+        echo "RootFS SliTaz absent."
+        echo "Installe d'abord un véritable rootfs SliTaz."
+        return 1
+    fi
+
+    echo "Environnement prêt."
+    log "Préparation terminée."
+}
+
+launch() {
+    local mode="${1:-window}"
+    local display_num="${DISPLAY_NUM:-:1}"
+
+    require_root
+
+    if [[ ! -x "$TERRA_SLITAZ_ROOTFS/bin/sh" ]]; then
+        echo "RootFS SliTaz absent."
+        return 1
+    fi
+
+    if ! command -v Xephyr >/dev/null 2>&1; then
+        echo "Xephyr absent. Installer xserver-xephyr."
+        return 1
+    fi
+
+    if ! command -v systemd-nspawn >/dev/null 2>&1; then
+        echo "systemd-container absent."
+        return 1
+    fi
+
+    local current_user="${SUDO_USER:-}"
+    local user_home=""
+
+    if [[ -n "$current_user" ]]; then
+        user_home="$(getent passwd "$current_user" | cut -d: -f6)"
+    fi
+
+    if [[ -z "$user_home" ]]; then
+        echo "Lance ce programme avec sudo depuis une session graphique."
+        return 1
+    fi
+
+    local host_display="${DISPLAY:-:0}"
+
+    echo "Lancement de SliTaz : $mode"
+
+    if [[ "$mode" == "fullscreen" ]]; then
+        sudo -u "$current_user" Xephyr "$display_num" \
+            -fullscreen -ac -screen 1280x800 &
+    else
+        sudo -u "$current_user" Xephyr "$display_num" \
+            -ac -screen 1024x700 &
+    fi
+
+    sleep 3
+
+    echo "Ouverture de l'environnement graphique..."
+
+    systemd-nspawn \
+        --quiet \
+        -D "$TERRA_SLITAZ_ROOTFS" \
+        --bind=/tmp/.X11-unix \
+        --setenv="DISPLAY=$display_num" \
+        --setenv="HOME=/root" \
+        /bin/sh -lc "$SLITAZ_SESSION_CMD"
+
+    echo "Session SliTaz terminée."
+}
+
+tablet() {
+    header
+    echo "Configuration tablette tactile"
+
+    if command -v onboard >/dev/null 2>&1; then
+        echo "Clavier virtuel disponible : Onboard"
+        onboard &
+    else
+        echo "Clavier virtuel absent."
+        echo "Installer : apt install onboard"
+    fi
+}
+
+help_menu() {
+    header
+    echo "Commandes disponibles :"
+    echo "  help        Afficher l'aide"
+    echo "  info        Informations système"
+    echo "  status      État du module"
+    echo "  prepare     Préparer SliTaz"
+    echo "  window      Lancer en fenêtre"
+    echo "  fullscreen  Lancer en plein écran"
+    echo "  tablet      Clavier virtuel"
+    echo
+}
+
+load_config
+
+case "${1:-help}" in
+    help)       help_menu ;;
+    info)       info ;;
+    status)     status ;;
+    prepare)    prepare ;;
+    window)     launch window ;;
+    fullscreen) launch fullscreen ;;
+    tablet)     tablet ;;
+    *)
+        echo "Commande inconnue : $1"
+        help_menu
+        exit 1
+        ;;
+esac
+

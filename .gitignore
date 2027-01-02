@@ -1,0 +1,33 @@
+# Android / Gradle
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# IDE et système
+.DS_Store
+Thumbs.db
+
+# Signatures Android
+*.jks
+*.keystore
+
+# APK et bundles
+*.apk
+*.aab
+
+# Binaires de compilation
+*.so
+*.o
+*.a
+*.fd
+
+# Exécutables QEMU compilés
+**/qemu-system-*
+**/test-multi-target
+
+# Builds Android QEMU
+**/build-android/
+**/build-android-arm64/

@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'org.terralinux1004.desktop'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'org.terralinux1004.desktop'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '0.1.0'
+    }
+}

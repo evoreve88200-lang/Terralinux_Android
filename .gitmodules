@@ -1,0 +1,11 @@
+[submodule "TerraLinuxAndroid/native/qemu/source"]
+    path = TerraLinuxAndroid/native/qemu/source
+    url = https://github.com/qemu/qemu.git
+
+[submodule "TerraLinuxAndroid_QEMU/native/qemu/source"]
+    path = TerraLinuxAndroid_QEMU/native/qemu/source
+    url = https://github.com/qemu/qemu.git
+
+[submodule "TerraLinuxAndroid_QEMU/native/libffi-android"]
+    path = TerraLinuxAndroid_QEMU/native/libffi-android
+    url = https://github.com/libffi/libffi.git

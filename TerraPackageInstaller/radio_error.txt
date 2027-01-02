@@ -1,0 +1,805 @@
+--------- beginning of main
+12-31 01:52:23.200  1057  1057 W ndroid.systemui: type=1400 audit(0.0:3070): avc: denied { search } for name="11142" dev="proc" ino=87897 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:r:shell:s0 tclass=dir permissive=0
+12-31 01:52:23.200  1057  1057 W ndroid.systemui: type=1400 audit(0.0:3071): avc: denied { search } for name="11142" dev="proc" ino=87897 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:r:shell:s0 tclass=dir permissive=0
+12-31 01:52:23.200  1057  1057 W ndroid.systemui: type=1400 audit(0.0:3072): avc: denied { search } for name="11142" dev="proc" ino=87897 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:r:shell:s0 tclass=dir permissive=0
+--------- beginning of system
+12-31 01:52:23.212  1057  1057 W ProcessCpuTracker: Skipping unknown process pid 11142
+12-31 01:52:23.218   222   959 I BufferQueueProducer: [Load Average](this:0x7f7e7da400,id:11,api:1,p:1057,c:222) queueBuffer: fps=0.50 dur=1987.02 max=1987.02 min=1987.02
+12-31 01:52:23.238   222   222 I SurfaceFlinger: [Built-in Screen (type:0)] fps:0.501266,dur:1994.95,max:1994.95,min:1994.95
+12-31 01:52:23.449  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:23.449   898  1512 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:23.449   898  1512 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:23.449   898  1512 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:23.473 11142 11142 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 01:52:23.479 11142 11142 D AndroidRuntime: CheckJNI is OFF
+12-31 01:52:23.483 11142 11142 W art     : 70832000-716b5000 rw-p 00000000 fd:00 276356                             /data/dalvik-cache/arm64/system@framework@boot.art
+12-31 01:52:23.483 11142 11142 W art     : 7f8b936000-7f8dd16000 r--p 00000000 b3:14 1265                           /system/framework/arm64/boot.oat
+12-31 01:52:23.483 11142 11142 W art     : 7f8dd16000-7f90414000 r-xp 023e0000 b3:14 1265                           /system/framework/arm64/boot.oat
+12-31 01:52:23.483 11142 11142 W art     : 7f90414000-7f90415000 rw-p 04ade000 b3:14 1265                           /system/framework/arm64/boot.oat
+12-31 01:52:23.483 11142 11142 W art     : 7f90415000-7f90440000 r--p 00e83000 fd:00 276356                         /data/dalvik-cache/arm64/system@framework@boot.art
+12-31 01:52:23.483 11142 11142 W art     : 7f90440000-7f90480000 rw-p 00000000 00:00 0                              [anon:libc_malloc]
+12-31 01:52:23.483 11142 11142 W art     : 7f90483000-7f90a68000 r-xp 00000000 b3:14 1905                           /system/lib64/libart.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90a68000-7f90a7b000 r--p 005f0000 b3:14 1905                           /system/lib64/libart.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90a7b000-7f90a7d000 rw-p 00603000 b3:14 1905                           /system/lib64/libart.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90a7d000-7f90a80000 rw-p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90a80000-7f90d40000 rw-p 00000000 00:00 0                              [anon:libc_malloc]
+12-31 01:52:23.484 11142 11142 W art     : 7f90d5d000-7f90d5e000 r-xp 00000000 b3:14 2172                           /system/lib64/libsigchain.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90d5e000-7f90d6d000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90d6d000-7f90d6e000 r--p 00000000 b3:14 2172                           /system/lib64/libsigchain.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90d6e000-7f90d6f000 rw-p 00001000 b3:14 2172                           /system/lib64/libsigchain.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90d74000-7f90d75000 r--s 00000000 00:03 4026533927                     /proc/xlog/setfil
+12-31 01:52:23.484 11142 11142 W art     : 7f90d75000-7f90d79000 r--p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90d79000-7f90d99000 r--s 00000000 00:0d 17                             /dev/__properties__
+12-31 01:52:23.484 11142 11142 W art     : 7f90d99000-7f90d9a000 rw-p 00000000 00:00 0                              [anon:linker_alloc_vector]
+12-31 01:52:23.484 11142 11142 W art     : 7f90d9a000-7f90d9b000 r--p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90d9b000-7f90df1000 r-xp 00000000 b3:14 2030                           /system/lib64/libfs_mgr.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90df1000-7f90e00000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e00000-7f90e03000 r--p 00055000 b3:14 2030                           /system/lib64/libfs_mgr.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e03000-7f90e04000 rw-p 00058000 b3:14 2030                           /system/lib64/libfs_mgr.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e04000-7f90e06000 r-xp 00000000 b3:14 2140                           /system/lib64/libnvram_sec.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e06000-7f90e15000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e15000-7f90e16000 r--p 00001000 b3:14 2140                           /system/lib64/libnvram_sec.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e16000-7f90e17000 rw-p 00002000 b3:14 2140                           /system/lib64/libnvram_sec.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e17000-7f90e18000 rw-p 00000000 00:00 0                              [anon:linker_alloc_vector]
+12-31 01:52:23.484 11142 11142 W art     : 7f90e18000-7f90e19000 r-xp 00000000 b3:14 2139                           /system/lib64/libnvram_platform.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e19000-7f90e28000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e28000-7f90e29000 r--p 00000000 b3:14 2139                           /system/lib64/libnvram_platform.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e29000-7f90e2a000 rw-p 00001000 b3:14 2139                           /system/lib64/libnvram_platform.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e2a000-7f90e2b000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.484 11142 11142 W art     : 7f90e2b000-7f90e2e000 r-xp 00000000 b3:14 1983                           /system/lib64/libcustom_nvram.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e2e000-7f90e3d000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e3d000-7f90e40000 r--p 00002000 b3:14 1983                           /system/lib64/libcustom_nvram.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e40000-7f90e4b000 rw-p 00005000 b3:14 1983                           /system/lib64/libcustom_nvram.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e4b000-7f90e4c000 rw-p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e4c000-7f90e88000 r-xp 00000000 b3:14 2120                           /system/lib64/libmtkjpeg.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e88000-7f90e97000 ---p 00000000 00:00 0 
+12-31 01:52:23.484 11142 11142 W art     : 7f90e97000-7f90e98000 r--p 0003b000 b3:14 2120                           /system/lib64/libmtkjpeg.so
+12-31 01:52:23.484 11142 11142 W art     : 7f90e98000-7f90e99000 rw-p 0003c000 b3:14 2120                           /system/lib64/libmtkjpeg.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90e99000-7f90ead000 r-xp 00000000 b3:14 2137                           /system/lib64/libnvram.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ead000-7f90ebc000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90ebc000-7f90ebd000 r--p 00013000 b3:14 2137                           /system/lib64/libnvram.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ebd000-7f90ebe000 rw-p 00014000 b3:14 2137                           /system/lib64/libnvram.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ebe000-7f90eca000 r-xp 00000000 b3:14 1935                           /system/lib64/libbwc.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90eca000-7f90eda000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90eda000-7f90edc000 r--p 0000d000 b3:14 1935                           /system/lib64/libbwc.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90edc000-7f90edd000 rw-p 0000f000 b3:14 1935                           /system/lib64/libbwc.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90edd000-7f90ee3000 r-xp 00000000 b3:14 1894                           /system/lib64/libSwJpgCodec.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ee3000-7f90ef2000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90ef2000-7f90ef3000 r--p 00005000 b3:14 1894                           /system/lib64/libSwJpgCodec.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ef3000-7f90ef4000 rw-p 00006000 b3:14 1894                           /system/lib64/libSwJpgCodec.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90ef4000-7f90ef5000 r--p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90ef5000-7f90efb000 r-xp 00000000 b3:14 2141                           /system/lib64/libnvramagentclient.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90efb000-7f90f0b000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90f0b000-7f90f0c000 r--p 00006000 b3:14 2141                           /system/lib64/libnvramagentclient.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90f0c000-7f90f0d000 rw-p 00007000 b3:14 2141                           /system/lib64/libnvramagentclient.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90f0d000-7f90f11000 r-xp 00000000 b3:14 1997                           /system/lib64/libdrmmtkwhitelist.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90f11000-7f90f20000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f90f20000-7f90f21000 r--p 00003000 b3:14 1997                           /system/lib64/libdrmmtkwhitelist.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90f21000-7f90f22000 rw-p 00004000 b3:14 1997                           /system/lib64/libdrmmtkwhitelist.so
+12-31 01:52:23.485 11142 11142 W art     : 7f90f22000-7f91e3e000 r-xp 00000000 b3:14 1878                           /system/lib64/libLLVM.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91e3e000-7f91e4d000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f91e4d000-7f91ee8000 r--p 00f28000 b3:14 1878                           /system/lib64/libLLVM.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91ee8000-7f91eec000 rw-p 00fc3000 b3:14 1878                           /system/lib64/libLLVM.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91eec000-7f91efa000 rw-p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f91efa000-7f91efb000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.485 11142 11142 W art     : 7f91efb000-7f91f45000 r-xp 00000000 b3:14 1923                           /system/lib64/libbcinfo.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91f45000-7f91f55000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f91f55000-7f91f56000 r--p 0004a000 b3:14 1923                           /system/lib64/libbcinfo.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91f56000-7f91f57000 rw-p 0004b000 b3:14 1923                           /system/lib64/libbcinfo.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91f57000-7f91fb8000 r-xp 00000000 b3:14 1922                           /system/lib64/libbcc.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91fb8000-7f91fc7000 ---p 00000000 00:00 0 
+12-31 01:52:23.485 11142 11142 W art     : 7f91fc7000-7f91fc9000 r--p 00061000 b3:14 1922                           /system/lib64/libbcc.so
+12-31 01:52:23.485 11142 11142 W art     : 7f91fc9000-7f91fca000 rw-p 00063000 b3:14 1922                           /system/lib64/libbcc.so
+12-31 01:52:23.486 11142 11142 W art     : 7f91fca000-7f91fcb000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.486 11142 11142 W art     : 7f91fcb000-7f91fdf000 r-xp 00000000 b3:14 2239                           /system/lib64/libvcodec_utility.so
+12-31 01:52:23.486 11142 11142 W art     : 7f91fdf000-7f91fef000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f91fef000-7f91ff0000 r--p 00014000 b3:14 2239                           /system/lib64/libvcodec_utility.so
+12-31 01:52:23.486 11142 11142 W art     : 7f91ff0000-7f91ff1000 rw-p 00015000 b3:14 2239                           /system/lib64/libvcodec_utility.so
+12-31 01:52:23.486 11142 11142 W art     : 7f91ff1000-7f91ffb000 rw-p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f91ffb000-7f92007000 r-xp 00000000 b3:14 1977                           /system/lib64/libcommon_time_client.so
+12-31 01:52:23.486 11142 11142 W art     : 7f92007000-7f92016000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f92016000-7f9201b000 r--p 0000f000 b3:14 1977                           /system/lib64/libcommon_time_client.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9201b000-7f9201c000 rw-p 00014000 b3:14 1977                           /system/lib64/libcommon_time_client.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9201c000-7f92036000 r-xp 00000000 b3:14 2136                           /system/lib64/libnl.so
+12-31 01:52:23.486 11142 11142 W art     : 7f92036000-7f92046000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f92046000-7f92047000 r--p 0001b000 b3:14 2136                           /system/lib64/libnl.so
+12-31 01:52:23.486 11142 11142 W art     : 7f92047000-7f92049000 rw-p 0001c000 b3:14 2136                           /system/lib64/libnl.so
+12-31 01:52:23.486 11142 11142 W art     : 7f92049000-7f9206c000 r-xp 00000000 b3:14 2157                           /system/lib64/libprotobuf-cpp-lite.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9206c000-7f9207c000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f9207c000-7f9207d000 r--p 00023000 b3:14 2157                           /system/lib64/libprotobuf-c
+12-31 01:52:23.486 11142 11142 W art     : pp-lite.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9207d000-7f9207e000 rw-p 00024000 b3:14 2157                           /system/lib64/libprotobuf-cpp-lite.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9207e000-7f9208d000 r-xp 00000000 b3:14 2153                           /system/lib64/libpq_prot.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9208d000-7f9209c000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f9209c000-7f9209e000 r--p 0000f000 b3:14 2153                           /system/lib64/libpq_prot.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9209e000-7f9209f000 rw-p 00011000 b3:14 2153                           /system/lib64/libpq_prot.so
+12-31 01:52:23.486 11142 11142 W art     : 7f9209f000-7f920ae000 r-xp 00000000 b3:14 2154        
+12-31 01:52:23.486 11142 11142 W art     :                    /system/lib64/libpqservice.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920ae000-7f920be000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f920be000-7f920c1000 r--p 00013000 b3:14 2154                           /system/lib64/libpqservice.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920c1000-7f920c2000 rw-p 00016000 b3:14 2154                           /system/lib64/libpqservice.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920c2000-7f920c3000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.486 11142 11142 W art     : 7f920c3000-7f920c5000 r-xp 00000000 b3:14 2060                           /system/lib64/libion_mtk.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920c5000-7f920d4000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f920d4000-7f920d5000 r--p 00001000 b3:14 2060                           /system/lib64/libion_mtk.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920d5000-7f920d6000 rw-p 00002000 b3:14 2060                           /system/lib64/libion_mtk.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920d6000-7f920da000 r-xp 00000000 b3:14 2085                           /system/lib64/libm4u.so
+12-31 01:52:23.486 11142 11142 W art     : 7f920da000-7f920e9000 ---p 00000000 00:00 0 
+12-31 01:52:23.486 11142 11142 W art     : 7f920e9000-7f920ea000 r--p 00003000 b3:14 2085                           /system/lib64/libm4u.so
+12-31 01:52:23.487 11142 11142 W art     : 7f920ea000-7f920eb000 rw-p 00004000 b3:14 2085                           /system/lib64/libm4u.so
+12-31 01:52:23.487 11142 11142 W art     : 7f920eb000-7f920ed000 r-xp 00000000 b3:14 2059                           /system/lib64/libion.so
+12-31 01:52:23.487 11142 11142 W art     : 7f920ed000-7f920fc000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f920fc000-7f920fd000 r--p 00001000 b3:14 2059                           /system/lib64/libion.so
+12-31 01:52:23.487 11142 11142 W art     : 7f920fd000-7f920fe000 rw-p 00002000 b3:14 2059                           /system/lib64/libion.so
+12-31 01:52:23.487 11142 11142 W art     : 7f920fe000-7f9210f000 r-xp 00000000 b3:14 1876                           /system/lib64/libJpgDecPipe.so
+12-31 01:52:23.487 11142 11142 W art     : 7f9210f000-7f9211e000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f9211e000-7f92120000 r--p 00011000 b3:14 1876                           /system/lib64/libJpgDecPipe.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92120000-7f92121000 rw-p 00013000 b3:14 1876                           /system/lib64/libJpgDecPipe.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92121000-7f92123000 r-xp 00000000 b3:14 2114                           /system/lib64/libmrdump.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92123000-7f92132000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92132000-7f92134000 r--p 00001000 b3:14 2114                           /system/lib64/libmrdump.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92134000-7f92135000 rw-p 00003000 b3:14 2114                           /system/lib64/libmrdump.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92135000-7f92136000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.487 11142 11142 W art     : 7f92136000-7f921f6000 r-xp 00000000 b3:14 1996                           /system/lib64/libdrmmtkutil.so
+12-31 01:52:23.487 11142 11142 W art     : 7f921f6000-7f92205000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92205000-7f9220c000 r--p 000c8000 b3:14 1996                           /system/lib64/libdrmmtkutil.so
+12-31 01:52:23.487 11142 11142 W art     : 7f9220c000-7f9220e000 rw-p 000cf000 b3:14 1996                           /system/lib64/libdrmmtkutil.so
+12-31 01:52:23.487 11142 11142 W art     : 7f9220e000-7f9220f000 rw-p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f9220f000-7f92212000 r-xp 00000000 b3:14 1984                           /system/lib64/libcustom_prop.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92212000-7f92221000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92221000-7f92222000 r--p 00002000 b3:14 1984                           /system/lib64/libcustom_prop.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92222000-7f92223000 rw-p 00003000 b3:14 1984                           /system/lib64/libcustom_prop.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92223000-7f92226000 rw-p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92226000-7f92227000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.487 11142 11142 W art     : 7f92227000-7f92231000 r-xp 00000000 b3:14 2191                           /system/lib64/libstagefright_avc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92231000-7f92240000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92240000-7f92241000 r--p 00009000 b3:14 2191                           /system/lib64/libstagefright_avc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92241000-7f92242000 rw-p 0000a000 b3:14 2191                           /system/lib64/libstagefright_avc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92242000-7f92243000 r-xp 00000000 b3:14 2192                           /system/lib64/libstagefright_enc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92243000-7f92252000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92252000-7f92253000 r--p 00000000 b3:14 2192                           /system/lib64/libstagefright_enc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92253000-7f92254000 rw-p 00001000 b3:14 2192                           /system/lib64/libstagefright_enc_common.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92254000-7f92257000 r-xp 00000000 b3:14 2151                           /system/lib64/libpowermanager.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92257000-7f92267000 ---p 00000000 00:00 0 
+12-31 01:52:23.487 11142 11142 W art     : 7f92267000-7f92268000 r--p 00003000 b3:14 2151                           /system/lib64/libpowermanager.so
+12-31 01:52:23.487 11142 11142 W art     : 7f92268000-7f92269000 rw-p 00004000 b3:14 2151                           /system/lib64/libpowermanager.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92269000-7f92286000 r-xp 00000000 b3:14 2243                           /system/lib64/libvorbisidec.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92286000-7f92295000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f92295000-7f92296000 r--p 0001c000 b3:14 2243                           /system/lib64/libvorbisidec.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92296000-7f92297000 rw-p 0001d000 b3:14 2243                           /system/lib64/libvorbisidec.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92297000-7f9229a000 r-xp 00000000 b3:14 2216                           /system/lib64/libstagefright_yuv.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9229a000-7f922a9000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f922a9000-7f922aa000 r--p 00002000 b3:14 2216                           /system/lib64/libstagefright_yuv.so
+12-31 01:52:23.488 11142 11142 W art     : 7f922aa000-7f922ab000 rw-p 00003000 b3:14 2216                           /system/lib64/libstagefright_yuv.so
+12-31 01:52:23.488 11142 11142 W art     : 7f922ab000-7f922e3000 r-xp 00000000 b3:14 2195                           /system/lib64/libstagefright_omx.so
+12-31 01:52:23.488 11142 11142 W art     : 7f922e3000-7f922f2000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f922f2000-7f922f7000 r--p 0003d000 b3:14 2195                           /system/lib64/libstagefright_omx.so
+12-31 01:52:23.488 11142 11142 W art     : 7f922f7000-7f922f8000 rw-p 00042000 b3:14 2195                           /system/lib64/libstagefright_omx.so
+12-31 01:52:23.488 11142 11142 W art     : 7f922f8000-7f92343000 r-xp 00000000 b3:14 2142                           /system/lib64/libopus.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92343000-7f92353000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f92353000-7f92354000 r--p 0004b000 b3:14 2142                           /system/lib64/libopus.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92354000-7f92355000 rw-p 0004c000 b3:14 2142                           /system/lib64/libopus.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92355000-7f92359000 r-xp 00000000 b3:14 2103                           /system/lib64/libmediautils.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92359000-7f92369000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f92369000-7f9236a000 r--p 00004000 b3:14 2103                           /system/lib64/libmediautils.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9236a000-7f9236b000 rw-p 00005000 b3:14 2103                           /system/lib64/libmediautils.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9236b000-7f92389000 r-xp 00000000 b3:14 1994                           /system/lib64/libdrmframework.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92389000-7f92398000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f92398000-7f9239d000 r--p 00022000 b3:14 1994                           /system/lib64/libdrmframework.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9239d000-7f9239e000 rw-p 00027000 b3:14 1994                           /system/lib64/libdrmframework.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9239e000-7f923c7000 r-xp 00000000 b3:14 1892                           /system/lib64/libRScpp.so
+12-31 01:52:23.488 11142 11142 W art     : 7f923c7000-7f923d7000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f923d7000-7f923d8000 r--p 00029000 b3:14 1892                           /system/lib64/libRScpp.so
+12-31 01:52:23.488 11142 11142 W art     : 7f923d8000-7f923d9000 rw-p 0002a000 b3:14 1892                           /system/lib64/libRScpp.so
+12-31 01:52:23.488 11142 11142 W art     : 7f923d9000-7f9242c000 r-xp 00000000 b3:14 1887                           /system/lib64/libRS.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9242c000-7f9243c000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f9243c000-7f9243f000 r--p 00056000 b3:14 1887                           /system/lib64/libRS.so
+12-31 01:52:23.488 11142 11142 W art     : 7f9243f000-7f92440000 rw-p 00059000 b3:14 1887                           /system/lib64/libRS.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92440000-7f92444000 r-xp 00000000 b3:14 2116                           /system/lib64/libmtk_drvb.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92444000-7f92453000 ---p 00000000 00:00 0 
+12-31 01:52:23.488 11142 11142 W art     : 7f92453000-7f92454000 r--p 00003000 b3:14 2116                           /system/lib64/libmtk_drvb.so
+12-31 01:52:23.488 11142 11142 W art     : 7f92454000-7f92455000 rw-p 00004000 b3:14 2116                           /system/lib64/libmtk_drvb.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92455000-7f92456000 r-xp 00000000 b3:14 2125                           /system/lib64/libmtksqlite3_custom.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92456000-7f92465000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f92465000-7f92466000 r--p 00000000 b3:14 2125                           /system/lib64/libmtksqlite3_custom.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92466000-7f92467000 rw-p 00001000 b3:14 2125                           /system/lib64/libmtksqlite3_custom.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92467000-7f9246a000 r-xp 00000000 b3:14 2185                           /system/lib64/libspeexresampler.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9246a000-7f92479000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f92479000-7f9247a000 r--p 00002000 b3:14 2185                           /system/lib64/libspeexresampler.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9247a000-7f9247b000 rw-p 00003000 b3:14 2185                           /system/lib64/libspeexresampler.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9247b000-7f9249e000 r-xp 00000000 b3:14 2240                           /system/lib64/libvcodecdrv.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9249e000-7f924ae000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f924ae000-7f924af000 r--p 00023000 b3:14 2240                           /system/lib64/libvcodecdrv.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924af000-7f924d8000 rw-p 00024000 b3:14 2240                           /system/lib64/libvcodecdrv.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924d8000-7f924e3000 r-xp 00000000 b3:14 2131                           /system/lib64/libnbaio.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924e3000-7f924f3000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f924f3000-7f924f4000 r--p 0000b000 b3:14 2131                           /system/lib64/libnbaio.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924f4000-7f924f5000 rw-p 0000c000 b3:14 2131                           /system/lib64/libnbaio.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924f5000-7f924ff000 r-xp 00000000 b3:14 2223                           /system/lib64/libsysutils.so
+12-31 01:52:23.489 11142 11142 W art     : 7f924ff000-7f9250f000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f9250f000-7f92510000 r--p 0000a000 b3:14 2223                           /system/lib64/libsysutils.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92510000-7f92511000 rw-p 0000b000 b3:14 2223                           /system/lib64/libsysutils.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92511000-7f9252b000 r-xp 00000000 b3:14 2144                           /system/lib64/libpcre.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9252b000-7f9253a000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f9253a000-7f9253b000 r--p 00019000 b3:14 2144                           /system/lib64/libpcre.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9253b000-7f9253c000 rw-p 0001a000 b3:14 2144                           /system/lib64/libpcre.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9253c000-7f92540000 r-xp 00000000 b3:14 2252                           /system/lib64/libwpa_client.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92540000-7f9254f000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f9254f000-7f92550000 r--p 00003000 b3:14 2252                           /system/lib64/libwpa_client.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92550000-7f92551000 rw-p 00004000 b3:14 2252                           /system/lib64/libwpa_client.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92551000-7f92552000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.489 11142 11142 W art     : 7f92552000-7f9261f000 r-xp 00000000 b3:14 1872                           /system/lib64/libGLES_trace.so
+12-31 01:52:23.489 11142 11142 W art     : 7f9261f000-7f92620000 r--p 000d0000 b3:14 1872                           /system/lib64/libGLES_trace.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92620000-7f92622000 rw-p 000d1000 b3:14 1872                           /system/lib64/libGLES_trace.so
+12-31 01:52:23.489 11142 11142 W art     : 7f92622000-7f926b1000 r-xp 00000000 b3:14 1993                           /system/lib64/libdpframework.so
+12-31 01:52:23.489 11142 11142 W art     : 7f926b1000-7f926c0000 ---p 00000000 00:00 0 
+12-31 01:52:23.489 11142 11142 W art     : 7f926c0000-7f926c3000 r--p 00091000 b3:14 1993                           /system/lib64/libdpframework.so
+12-31 01:52:23.489 11142 11142 W art     : 7f926c3000-7f926c4000 rw-p 00094000 b3:14 1993                           /system/lib64/libdpframework.so
+12-31 01:52:23.490 11142 11142 W art     : 7f926c4000-7f926c5000 r-xp 00000000 b3:14 2107                           /system/lib64/libmhalImageCodec.so
+12-31 01:52:23.490 11142 11142 W art     : 7f926c5000-7f926d4000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f926d4000-7f926d5000 r--p 00000000 b3:14 2107                           /system/lib64/libmhalImageCodec.so
+12-31 01:52:23.490 11142 11142 W art     : 7f926d5000-7f926d6000 rw-p 00001000 b3:14 2107                           /system/lib64/libmhalImageCodec.so
+12-31 01:52:23.490 11142 11142 W art     : 7f926d6000-7f9273d000 r-xp 00000000 b3:14 2031                           /system/lib64/libft2.so
+12-31 01:52:23.490 11142 11142 W art     : 7f9273d000-7f9274d000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f9274d000-7f92750000 r--p 00069000 b3:14 2031                           /system/lib64/libft2.so
+12-31 01:52:23.490 11142 11142 W art     : 7f92750000-7f92751000 rw-p 0006c000 b3:14 2031                           /system/lib64/libft2.so
+12-31 01:52:23.490 11142 11142 W art     : 7f92751000-7f92783000 r-xp 00000000 b3:14 2149                           /system/lib64/libpng.so
+12-31 01:52:23.490 11142 11142 W art     : 7f92783000-7f92793000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f92793000-7f92794000 r--p 00032000 b3:14 2149                           /system/lib64/libpng.so
+12-31 01:52:23.490 11142 11142 W art     : 7f92794000-7f92795000 rw-p 00033000 b3:14 2149                           /system/lib64/libpng.so
+12-31 01:52:23.490 11142 11142 W art     : 7f92795000-7f9279a000 r-xp 00000000 b3:14 2228                           /system/lib64/libtouchfilter.so
+12-31 01:52:23.490 11142 11142 W art     : 7f9279a000-7f927a9000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f927a9000-7f927aa000 r--p 00004000 b3:14 2228                           /system/lib64/libtouchfilter.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927aa000-7f927ab000 rw-p 00005000 b3:14 2228                           /system/lib64/libtouchfilter.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927ab000-7f927af000 r-xp 00000000 b3:14 2037                           /system/lib64/libgralloc_extra.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927af000-7f927be000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f927be000-7f927bf000 r--p 00003000 b3:14 2037                           /system/lib64/libgralloc_extra.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927bf000-7f927c0000 rw-p 00004000 b3:14 2037                           /system/lib64/libgralloc_extra.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927c0000-7f927cc000 r-xp 00000000 b3:14 2233                           /system/lib64/libui_ext.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927cc000-7f927dc000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f927dc000-7f927de000 r--p 0000e000 b3:14 2233                           /system/lib64/libui_ext.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927de000-7f927df000 rw-p 00010000 b3:14 2233                           /system/lib64/libui_ext.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927df000-7f927e0000 r-xp 00000000 b3:14 2222                           /system/lib64/libsync.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927e0000-7f927ef000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f927ef000-7f927f0000 r--p 00000000 b3:14 2222                           /system/lib64/libsync.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927f0000-7f927f1000 rw-p 00001000 b3:14 2222                           /system/lib64/libsync.so
+12-31 01:52:23.490 11142 11142 W art     : 7f927f1000-7f9280c000 r-xp 00000000 b3:14 1897                           /system/lib64/libaed.so
+12-31 01:52:23.490 11142 11142 W art     : 7f9280c000-7f9281b000 ---p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f9281b000-7f9281c000 r--p 0001a000 b3:14 1897                           /system/lib64/libaed.so
+12-31 01:52:23.490 11142 11142 W art     : 7f9281c000-7f9281d000 rw-p 0001b000 b3:14 1897                           /system/lib64/libaed.so
+12-31 01:52:23.490 11142 11142 W art     : 7f9281d000-7f92825000 rw-p 00000000 00:00 0 
+12-31 01:52:23.490 11142 11142 W art     : 7f92825000-7f92828000 r-xp 00000000 b3:14 2218                           /system/lib64/libstdc++.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92828000-7f92837000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92837000-7f92838000 r--p 00002000 b3:14 2218                           /system/lib64/libstdc++.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92838000-7f92839000 rw-p 00003000 b3:14 2218                           /system/lib64/libstdc++.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92839000-7f92854000 r-xp 00000000 b3:14 2234                           /system/lib64/libunwind.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92854000-7f92864000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92864000-7f92865000 r--p 0001b000 b3:14 2234                           /system/lib64/libunwind.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92865000-7f92866000 rw-p 0001c000 b3:14 2234                           /system/lib64/libunwind.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92866000-7f928d1000 rw-p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f928d1000-7f928da000 r-xp 00000000 b3:14 1921                           /system/lib64/libbase.so
+12-31 01:52:23.491 11142 11142 W art     : 7f928da000-7f928e9000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f928e9000-7f928ea000 r--p 00008000 b3:14 1921                           /system/lib64/libbase.so
+12-31 01:52:23.491 11142 11142 W art     : 7f928ea000-7f928eb000 rw-p 00009000 b3:14 1921                           /system/lib64/libbase.so
+12-31 01:52:23.491 11142 11142 W art     : 7f928eb000-7f928ef000 r-xp 00000000 b3:14 2000                           /system/lib64/libeffects.so
+12-31 01:52:23.491 11142 11142 W art     : 7f928ef000-7f928fe000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f928fe000-7f928ff000 r--p 00003000 b3:14 2000                           /system/lib64/libeffects.so
+12-31 01:52:23.491 11142 11142 W art     : 7f928ff000-7f92900000 rw-p 00004000 b3:14 2000                           /system/lib64/libeffects.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92900000-7f92902000 r-xp 00000000 b3:14 2194                           /system/lib64/libstagefright_http_support.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92902000-7f92911000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92911000-7f92912000 r--p 00001000 b3:14 2194                           /system/lib64/libstagefright_http_support.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92912000-7f92913000 rw-p 00002000 b3:14 2194                           /system/lib64/libstagefright_http_support.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92913000-7f92935000 r-xp 00000000 b3:14 2193                           /system/lib64/libstagefright_foundation.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92935000-7f92944000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92944000-7f92946000 r--p 00022000 b3:14 2193                           /system/lib64/libstagefright_foundation.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92946000-7f92947000 rw-p 00024000 b3:14 2193                           /system/lib64/libstagefright_foundation.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92947000-7f92c4d000 r-xp 00000000 b3:14 2189                           /system/lib64/libstagefright.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92c4d000-7f92c5c000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92c5c000-7f92c7b000 r--p 0030d000 b3:14 2189                           /system/lib64/libstagefright.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92c7b000-7f92c7c000 rw-p 0032c000 b3:14 2189                           /system/lib64/libstagefright.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92c7c000-7f92c7d000 rw-p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92c7d000-7f92d28000 r-xp 00000000 b3:14 2047                           /system/lib64/libhwui.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92d28000-7f92d37000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92d37000-7f92d3e000 r--p 000b3000 b3:14 2047                           /system/lib64/libhwui.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92d3e000-7f92d3f000 rw-p 000ba000 b3:14 2047                           /system/lib64/libhwui.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92d3f000-7f92d48000 r-xp 00000000 b3:14 2119                           /system/lib64/libmtkcamera_client.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92d48000-7f92d58000 ---p 00000000 00:00 0 
+12-31 01:52:23.491 11142 11142 W art     : 7f92d58000-7f92d59000 r--p 00009000 b3:14 2119                           /system/lib64/libmtkcamera_client.so
+12-31 01:52:23.491 11142 11142 W art     : 7f92d59000-7f92d5a000 rw-p 0000a000 b3:14 2119                           /system/lib64/libmtkcamera_client.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d5a000-7f92d63000 r-xp 00000000 b3:14 2124                           /system/lib64/libmtksqlite3_android.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d63000-7f92d72000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92d72000-7f92d73000 r--p 00008000 b3:14 2124                           /system/lib64/libmtksqlite3_android.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d73000-7f92d74000 rw-p 00009000 b3:14 2124                           /system/lib64/libmtksqlite3_android.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d74000-7f92d76000 r-xp 00000000 b3:14 2159                           /system/lib64/libradio_metadata.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d76000-7f92d85000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92d85000-7f92d86000 r--p 00001000 b3:14 2159                           /system/lib64/libradio_metadata.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d86000-7f92d87000 rw-p 00002000 b3:14 2159                           /system/lib64/libradio_metadata.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d87000-7f92d8a000 r-xp 00000000 b3:14 2128                           /system/lib64/libnativebridge.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d8a000-7f92d99000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92d99000-7f92d9a000 r--p 00002000 b3:14 2128                           /system/lib64/libnativebridge.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d9a000-7f92d9b000 rw-p 00003000 b3:14 2128                           /system/lib64/libnativebridge.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d9b000-7f92d9d000 r-xp 00000000 b3:14 2156                           /system/lib64/libprocessgroup.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92d9d000-7f92dac000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92dac000-7f92dad000 r--p 00001000 b3:14 2156                           /system/lib64/libprocessgroup.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dad000-7f92dae000 rw-p 00002000 b3:14 2156                           /system/lib64/libprocessgroup.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dae000-7f92dc4000 r-xp 00000000 b3:14 2108                           /system/lib64/libminikin.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dc4000-7f92dd4000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92dd4000-7f92dd5000 r--p 00016000 b3:14 2108                           /system/lib64/libminikin.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dd5000-7f92dd6000 rw-p 00017000 b3:14 2108                           /system/lib64/libminikin.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dd6000-7f92de0000 r-xp 00000000 b3:14 2180                           /system/lib64/libsoundtrigger.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92de0000-7f92def000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92def000-7f92df3000 r--p 0000d000 b3:14 2180                           /system/lib64/libsoundtrigger.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92df3000-7f92df4000 rw-p 00011000 b3:14 2180                           /system/lib64/libsoundtrigger.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92df4000-7f92dfe000 r-xp 00000000 b3:14 2158                           /system/lib64/libradio.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92dfe000-7f92e0d000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92e0d000-7f92e11000 r--p 0000d000 b3:14 2158                           /system/lib64/libradio.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e11000-7f92e12000 rw-p 00011000 b3:14 2158                           /system/lib64/libradio.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e12000-7f92e14000 r-xp 00000000 b3:14 2132                           /system/lib64/libnetd_client.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e14000-7f92e23000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92e23000-7f92e24000 r--p 00001000 b3:14 2132                           /system/lib64/libnetd_client.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e24000-7f92e25000 rw-p 00002000 b3:14 2132                           /system/lib64/libnetd_client.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e25000-7f92e37000 r-xp 00000000 b3:14 2052                           /system/lib64/libimg_utils.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e37000-7f92e46000 ---p 00000000 00:00 0 
+12-31 01:52:23.492 11142 11142 W art     : 7f92e46000-7f92e49000 r--p 00012000 b3:14 2052                           /system/lib64/libimg_utils.so
+12-31 01:52:23.492 11142 11142 W art     : 7f92e49000-7f92e4a000 rw-p 00015000 b3:14 2052                           /system/lib64/libimg_utils.so
+12-31 01:52:23.493 11142 11142 W art     : 7f92e4a000-7f9326e000 r-xp 00000000 b3:14 2145                           /system/lib64/libpdfium.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9326e000-7f9327d000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f9327d000-7f9328e000 r--p 00428000 b3:14 2145                           /system/lib64/libpdfium.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9328e000-7f93293000 rw-p 00439000 b3:14 2145                           /system/lib64/libpdfium.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93293000-7f93294000 rw-p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f93294000-7f9329e000 r-xp 00000000 b3:14 1919                           /system/lib64/libaudioutils.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9329e000-7f932ae000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f932ae000-7f932af000 r--p 0000a000 b3:14 1919                           /system/lib64/libaudioutils.so
+12-31 01:52:23.493 11142 11142 W art     : 7f932af000-7f932b0000 rw-p 0000b000 b3:14 1919                           /system/lib64/libaudioutils.so
+12-31 01:52:23.493 11142 11142 W art     : 7f932b0000-7f932cc000 r-xp 00000000 b3:14 2253                           /system/lib64/libz.so
+12-31 01:52:23.493 11142 11142 W art     : 7f932cc000-7f932db000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f932db000-7f932dc000 r--p 0001b000 b3:14 2253                           /system/lib64/libz.so
+12-31 01:52:23.493 11142 11142 W art     : 7f932dc000-7f932dd000 rw-p 0001c000 b3:14 2253                           /system/lib64/libz.so
+12-31 01:52:23.493 11142 11142 W art     : 7f932dd000-7f9334b000 r-xp 00000000 b3:14 2043                           /system/lib64/libharfbuzz_ng.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9334b000-7f9335a000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f9335a000-7f9335c000 r--p 0006d000 b3:14 2043                           /system/lib64/libharfbuzz_ng.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9335c000-7f9335d000 rw-p 0006f000 b3:14 2043                           /system/lib64/libharfbuzz_ng.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9335d000-7f93361000 r-xp 00000000 b3:14 2235                           /system/lib64/libusbhost.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93361000-7f93370000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f93370000-7f93371000 r--p 00003000 b3:14 2235                           /system/lib64/libusbhost.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93371000-7f93372000 rw-p 00004000 b3:14 2235                           /system/lib64/libusbhost.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93372000-7f933ab000 r-xp 00000000 b3:14 2076                           /system/lib64/libjpeg.so
+12-31 01:52:23.493 11142 11142 W art     : 7f933ab000-7f933ba000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f933ba000-7f933bb000 r--p 00038000 b3:14 2076                           /system/lib64/libjpeg.so
+12-31 01:52:23.493 11142 11142 W art     : 7f933bb000-7f933bc000 rw-p 00039000 b3:14 2076                           /system/lib64/libjpeg.so
+12-31 01:52:23.493 11142 11142 W art     : 7f933bc000-7f934a5000 r-xp 00000000 b3:14 2099                           /system/lib64/libmedia.so
+12-31 01:52:23.493 11142 11142 W art     : 7f934a5000-7f934b4000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f934b4000-7f934ef000 r--p 000ed000 b3:14 2099                           /system/lib64/libmedia.so
+12-31 01:52:23.493 11142 11142 W art     : 7f934ef000-7f934f0000 rw-p 00128000 b3:14 2099                           /system/lib64/libmedia.so
+12-31 01:52:23.493 11142 11142 W art     : 7f934f0000-7f9370c000 r-xp 00000000 b3:14 2048                           /system/lib64/libicui18n.so
+12-31 01:52:23.493 11142 11142 W art     : 7f9370c000-7f9371c000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f9371c000-7f93730000 r--p 00226000 b3:14 2048                           /system/lib64/libicui18n.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93730000-7f93731000 rw-p 0023a000 b3:14 2048                           /system/lib64/libicui18n.so
+12-31 01:52:23.493 11142 11142 W art     : 7f93731000-7f938b4000 r-xp 00000000 b3:14 2049                           /system/lib64/libicuuc.so
+12-31 01:52:23.493 11142 11142 W art     : 7f938b4000-7f938c4000 ---p 00000000 00:00 0 
+12-31 01:52:23.493 11142 11142 W art     : 7f938c4000-7f938d6000 r--p 0018c000 b3:14 2049                           /system/lib64/libicuuc.so
+12-31 01:52:23.493 11142 11142 W art     : 7f938d6000-7f938d7000 rw-p 0019e000 b3:14 2049                           /system/lib64/libicuuc.so
+12-31 01:52:23.494 11142 11142 W art     : 7f938d7000-7f938db000 rw-p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f938db000-7f9391e000 r-xp 00000000 b3:14 2188                           /system/lib64/libssl.so
+12-31 01:52:23.494 11142 11142 W art     : 7f9391e000-7f9392e000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f9392e000-7f93930000 r--p 00043000 b3:14 2188                           /system/lib64/libssl.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93930000-7f93931000 rw-p 00045000 b3:14 2188                           /system/lib64/libssl.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93931000-7f93a37000 r-xp 00000000 b3:14 1980                           /system/lib64/libcrypto.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93a37000-7f93a46000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93a46000-7f93a5a000 r--p 0010a000 b3:14 1980                           /system/lib64/libcrypto.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93a5a000-7f93a5b000 rw-p 0011e000 b3:14 1980                           /system/lib64/libcrypto.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93a5b000-7f93ab5000 r-xp 00000000 b3:14 2178                           /system/lib64/libsonivox.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93ab5000-7f93ac5000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93ac5000-7f93ac7000 r--p 0005a000 b3:14 2178                           /system/lib64/libsonivox.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93ac7000-7f93ac8000 rw-p 0005c000 b3:14 2178                           /system/lib64/libsonivox.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93ac8000-7f93ac9000 rw-p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93ac9000-7f93ade000 r-xp 00000000 b3:14 2169                           /system/lib64/libselinux.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93ade000-7f93aee000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93aee000-7f93aef000 r--p 00015000 b3:14 2169                           /system/lib64/libselinux.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93aef000-7f93af0000 rw-p 00016000 b3:14 2169                           /system/lib64/libselinux.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93af0000-7f93af1000 rw-p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93af1000-7f93af8000 r-xp 00000000 b3:14 2042                           /system/lib64/libhardware_legacy.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93af8000-7f93b08000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93b08000-7f93b0a000 r--p 00007000 b3:14 2042                           /system/lib64/libhardware_legacy.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b0a000-7f93b0b000 rw-p 00009000 b3:14 2042                           /system/lib64/libhardware_legacy.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b0b000-7f93b0c000 rw-p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93b0c000-7f93b0e000 r-xp 00000000 b3:14 2041                           /system/lib64/libhardware.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b0e000-7f93b1d000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93b1d000-7f93b1f000 r--p 00001000 b3:14 2041                           /system/lib64/libhardware.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b1f000-7f93b20000 rw-p 00003000 b3:14 2041                           /system/lib64/libhardware.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b20000-7f93b23000 r-xp 00000000 b3:14 1870                           /system/lib64/libETC1.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b23000-7f93b33000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93b33000-7f93b34000 r--p 00003000 b3:14 1870                           /system/lib64/libETC1.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b34000-7f93b35000 rw-p 00004000 b3:14 1870                           /system/lib64/libETC1.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b35000-7f93b45000 r-xp 00000000 b3:14 1874                           /system/lib64/libGLESv2.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b45000-7f93b54000 ---p 00000000 00:00 0 
+12-31 01:52:23.494 11142 11142 W art     : 7f93b54000-7f93b55000 r--p 0000f000 b3:14 1874                           /system/lib64/libGLESv2.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b55000-7f93b56000 rw-p 00010000 b3:14 1874                           /system/lib64/libGLESv2.so
+12-31 01:52:23.494 11142 11142 W art     : 7f93b56000-7f93b5f000 r-xp 00000000 b3:14 1873                           /system/lib64/libGLESv1_CM.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93b5f000-7f93b6e000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f93b6e000-7f93b6f000 r--p 00008000 b3:14 1873                           /system/lib64/libGLESv1_CM.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93b6f000-7f93b70000 rw-p 00009000 b3:14 1873                           /system/lib64/libGLESv1_CM.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93b70000-7f93c35000 r-xp 00000000 b3:14 1869                           /system/lib64/libEGL.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93c35000-7f93c44000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f93c44000-7f93c48000 r--p 000cd000 b3:14 1869                           /system/lib64/libEGL.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93c48000-7f93c54000 rw-p 000d1000 b3:14 1869                           /system/lib64/libEGL.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93c54000-7f93c5a000 rw-p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f93c5a000-7f93d14000 r-xp 00000000 b3:14 2186                           /system/lib64/libsqlite.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93d14000-7f93d24000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f93d24000-7f93d26000 r--p 000bd000 b3:14 2186                           /system/lib64/libsqlite.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93d26000-7f93d28000 rw-p 000bf000 b3:14 2186                           /system/lib64/libsqlite.so
+12-31 01:52:23.495 11142 11142 W art     : 7f93d28000-7f93d29000 rw-p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f93d29000-7f941d5000 r-xp 00000000 b3:14 2174                           /system/lib64/libskia.so
+12-31 01:52:23.495 11142 11142 W art     : 7f941d5000-7f941e4000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f941e4000-7f94215000 r--p 004ac000 b3:14 2174                           /system/lib64/libskia.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94215000-7f94217000 rw-p 004dd000 b3:14 2174                           /system/lib64/libskia.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94217000-7f94220000 rw-p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f94220000-7f94228000 r-xp 00000000 b3:14 1971                           /system/lib64/libcamera_metadata.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94228000-7f94237000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f94237000-7f94238000 r--p 00008000 b3:14 1971                           /system/lib64/libcamera_metadata.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94238000-7f94239000 rw-p 00009000 b3:14 1971                           /system/lib64/libcamera_metadata.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94239000-7f9423a000 rw-p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f9423a000-7f9426e000 r-xp 00000000 b3:14 1970                           /system/lib64/libcamera_client.so
+12-31 01:52:23.495 11142 11142 W art     : 7f9426e000-7f9427e000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f9427e000-7f94289000 r--p 00042000 b3:14 1970                           /system/lib64/libcamera_client.
+12-31 01:52:23.495 11142 11142 W art     : so
+12-31 01:52:23.495 11142 11142 W art     : 7f94289000-7f9428a000 rw-p 0004d000 b3:14 1970                           /system/lib64/libcamera_client.so
+12-31 01:52:23.495 11142 11142 W art     : 7f9428a000-7f942e5000 r-xp 00000000 b3:14 2057                           /system/lib64/libinputflinger.so
+12-31 01:52:23.495 11142 11142 W art     : 7f942e5000-7f942f5000 ---p 00000000 00:00 0
+12-31 01:52:23.495 11142 11142 W art     :  
+12-31 01:52:23.495 11142 11142 W art     : 7f942f5000-7f942f9000 r--p 0005f000 b3:14 2057                           /system/lib64/libinputflinger.so
+12-31 01:52:23.495 11142 11142 W art     : 7f942f9000-7f942fa000 rw-p 00063000 b3:14 2057                           /system/lib64/libinputflinger.so
+12-31 01:52:23.495 11142 11142 W art     : 7f942fa000-7f94320000 r-xp 00000000 b3:14 20
+12-31 01:52:23.495 11142 11142 W art     : 56                           /system/lib64/libinput.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94320000-7f9432f000 ---p 00000000 00:00 0 
+12-31 01:52:23.495 11142 11142 W art     : 7f9432f000-7f94335000 r--p 0002b000 b3:14 2056                           /system/lib64/libinput.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94335000-7f94336000 rw-p 00031000 b3:14 2056                           /system/lib64/libinput.so
+12-31 01:52:23.495 11142 11142 W art     : 7f94336000-7f943ab000 r-xp 00000000 b3:14 2038                           /system/lib64/libgui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f943ab000-7f943ba000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f943ba000-7f943d3000 r--p 0007a000 b3:14 2038                           /system/lib64/libgui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f943d3000-7f943d4000 rw-p 00093000 b3:14 2038                           /system/lib64/libgui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f943d4000-7f943ec000 r-xp 00000000 b3:14 2232                           /system/lib64/libui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f943ec000-7f943fc000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f943fc000-7f943ff000 r--p 0001b000 b3:14 2232                           /system/lib64/libui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f943ff000-7f94400000 rw-p 0001e000 b3:14 2232                           /system/lib64/libui.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94400000-7f9440c000 r-xp 00000000 b3:14 2134                           /system/lib64/libnetutils.so
+12-31 01:52:23.496 11142 11142 W art     : 7f9440c000-7f9441c000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f9441c000-7f9441d000 r--p 0000c000 b3:14 2134                           /system/lib64/libnetutils.so
+12-31 01:52:23.496 11142 11142 W art     : 7f9441d000-7f9441e000 rw-p 0000d000 b3:14 2134                           /system/lib64/libnetutils.so
+12-31 01:52:23.496 11142 11142 W art     : 7f9441e000-7f94425000 r-xp 00000000 b3:14 2130                           /system/lib64/libnativehelper.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94425000-7f94435000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f94435000-7f94436000 r--p 00007000 b3:14 2130                           /system/lib64/libnativehelper.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94436000-7f94437000 rw-p 00008000 b3:14 2130                           /system/lib64/libnativehelper.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94437000-7f94458000 r-xp 00000000 b3:14 2010                           /system/lib64/libexpat.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94458000-7f94468000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f94468000-7f9446b000 r--p 00021000 b3:14 2010                           /system/lib64/libexpat.so
+12-31 01:52:23.496 11142 11142 W art     : 7f9446b000-7f9446c000 rw-p 00024000 b3:14 2010                           /system/lib64/libexpat.so
+12-31 01:52:23.496 11142 11142 W art     : 7f9446c000-7f944a8000 r-xp 00000000 b3:14 1902                           /system/lib64/libandroidfw.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944a8000-7f944b8000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f944b8000-7f944ba000 r--p 0003d000 b3:14 1902                           /system/lib64/libandroidfw.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944ba000-7f944bb000 rw-p 0003f000 b3:14 1902                           /system/lib64/libandroidfw.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944bb000-7f944bc000 r-xp 00000000 b3:14 2106                           /system/lib64/libmemtrack.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944bc000-7f944cc000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f944cc000-7f944cd000 r--p 00001000 b3:14 2106                           /system/lib64/libmemtrack.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944cd000-7f944ce000 rw-p 00002000 b3:14 2106                           /system/lib64/libmemtrack.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944ce000-7f944d9000 r-xp 00000000 b3:14 1920                           /system/lib64/libbacktrace.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944d9000-7f944e8000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f944e8000-7f944e9000 r--p 0000a000 b3:14 1920                           /system/lib64/libbacktrace.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944e9000-7f944ea000 rw-p 0000b000 b3:14 1920                           /system/lib64/libbacktrace.so
+12-31 01:52:23.496 11142 11142 W art     : 7f944ea000-7f94522000 r-xp 00000000 b3:14 2084                           /system/lib64/libm.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94522000-7f94532000 ---p 00000000 00:00 0 
+12-31 01:52:23.496 11142 11142 W art     : 7f94532000-7f94533000 r--p 00038000 b3:14 2084                           /system/lib64/libm.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94533000-7f94534000 rw-p 00039000 b3:14 2084                           /system/lib64/libm.so
+12-31 01:52:23.496 11142 11142 W art     : 7f94534000-7f945f8000 r-xp 00000000 b3:14 1937                           /system/lib64/libc.so
+12-31 01:52:23.496 11142 11142 W art     : 7f945f8000-7f94607000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f94607000-7f9460d000 r--p 000c3000 b3:14 1937                           /system/lib64/libc.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9460d000-7f94610000 rw-p 000c9000 b3:14 1937                           /system/lib64/libc.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94610000-7f9461e000 rw-p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f9461e000-7f946f5000 r-xp 00000000 b3:14 1936                           /system/lib64/libc++.so
+12-31 01:52:23.497 11142 11142 W art     : 7f946f5000-7f94704000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f94704000-7f9470b000 r--p 000df000 b3:14 1936                           /system/lib64/libc++.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9470b000-7f9470c000 rw-p 000e6000 b3:14 1936                           /system/lib64/libc++.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9470c000-7f9470f000 rw-p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f9470f000-7f9474b000 r-xp 00000000 b3:14 2251                           /system/lib64/libwilhelm.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9474b000-7f9475a000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f9475a000-7f9475f000 r--p 00040000 b3:14 2251                           /system/lib64/libwilhelm.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9475f000-7f94760000 rw-p 00045000 b3:14 2251                           /system/lib64/libwilhelm.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94760000-7f948c8000 r-xp 00000000 b3:14 1900        
+12-31 01:52:23.497 11142 11142 W art     :                    /system/lib64/libandroid_runtime.so
+12-31 01:52:23.497 11142 11142 W art     : 7f948c8000-7f948d8000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f948d8000-7f948e4000 r--p 00177000 b3:14 1900                           /system/lib64/libandroid_runtime.so
+12-31 01:52:23.497 11142 11142 W art     : 7f948e4000-7f948f3000 rw-p 00183000 b3:14 1900                           /system/lib64/libandroid_runt
+12-31 01:52:23.497 11142 11142 W art     : ime.so
+12-31 01:52:23.497 11142 11142 W art     : 7f948f3000-7f948f5000 rw-p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f948f5000-7f9492c000 r-xp 00000000 b3:14 1925                           /system/lib64/libbinder.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9492c000-7f9493b000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f9493b000-7f94947000 r--p 00043000 b3:14 1925                    
+12-31 01:52:23.497 11142 11142 W art     :        /system/lib64/libbinder.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94947000-7f94948000 rw-p 0004f000 b3:14 1925                           /system/lib64/libbinder.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94948000-7f94952000 r-xp 00000000 b3:14 2082                           /system/lib64/liblog.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94952000-7f94961000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f94961000-7f94963000 r--p 00009000 b3:14 2082                           /system/lib64/liblog.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94963000-7f94964000 rw-p 0000b000 b3:14 2082                           /system/lib64/liblog.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94964000-7f94988000 r-xp 00000000 b3:14 2236                           /system/lib64/libutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94988000-7f94997000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f94997000-7f94999000 r--p 00023000 b3:14 2236                           /system/lib64/libutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f94999000-7f9499a000 rw-p 00025000 b3:14 2236                           /system/lib64/libutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f9499a000-7f949b0000 r-xp 00000000 b3:14 1985                           /system/lib64/libcutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f949b0000-7f949c0000 ---p 00000000 00:00 0 
+12-31 01:52:23.497 11142 11142 W art     : 7f949c0000-7f949c2000 r--p 00016000 b3:14 1985                           /system/lib64/libcutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f949c2000-7f949c3000 rw-p 00018000 b3:14 1985                           /system/lib64/libcutils.so
+12-31 01:52:23.497 11142 11142 W art     : 7f949c3000-7f949e3000 r--s 00000000 00:0d 17                             /dev/__properties__
+12-31 01:52:23.497 11142 11142 W art     : 7f949e3000-7f94a15000 r-xp 00000000 b3:14 447                            /system/bin/linker64
+12-31 01:52:23.498 11142 11142 W art     : 7f94a15000-7f94a16000 rw-p 00000000 00:00 0                              [anon:linker_alloc_vector]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a16000-7f94a18000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a18000-7f94a1a000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1a000-7f94a1b000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1b000-7f94a1c000 rw-p 00000000 00:00 0                              [anon:linker_alloc_64]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1c000-7f94a1d000 rw-p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1d000-7f94a1e000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1e000-7f94a1f000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a1f000-7f94a20000 rw-p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a20000-7f94a22000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a22000-7f94a23000 rw-p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a23000-7f94a24000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a24000-7f94a25000 r--p 00031000 b3:14 447                            /system/bin/linker64
+12-31 01:52:23.498 11142 11142 W art     : 7f94a25000-7f94a27000 rw-p 00032000 b3:14 447                            /system/bin/linker64
+12-31 01:52:23.498 11142 11142 W art     : 7f94a27000-7f94a2b000 rw-p 00000000 00:00 0 
+12-31 01:52:23.498 11142 11142 W art     : 7f94a2b000-7f94a2f000 r-xp 00000000 b3:14 321                            /system/bin/app_process64
+12-31 01:52:23.498 11142 11142 W art     : 7f94a2f000-7f94a30000 rw-p 00000000 00:00 0                              [anon:linker_alloc_vector]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a30000-7f94a33000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a33000-7f94a34000 rw-p 00000000 00:00 0                              [anon:linker_alloc_64]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a34000-7f94a36000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a36000-7f94a37000 rw-p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a37000-7f94a38000 r--p 00000000 00:00 0                              [anon:linker_alloc]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a38000-7f94a39000 r--p 00000000 00:00 0 
+12-31 01:52:23.498 11142 11142 W art     : 7f94a39000-7f94a3a000 ---p 00000000 00:00 0 
+12-31 01:52:23.498 11142 11142 W art     : 7f94a3a000-7f94a3d000 rw-p 00000000 00:00 0                              [anon:thread signal stack]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a3d000-7f94a3e000 r--p 00000000 00:00 0                              [vvar]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a3e000-7f94a3f000 r-xp 00000000 00:00 0                              [vdso]
+12-31 01:52:23.498 11142 11142 W art     : 7f94a3f000-7f94a40000 r--p 00004000 b3:14 321                            /system/bin/app_process64
+12-31 01:52:23.498 11142 11142 W art     : 7f94a40000-7f94a41000 rw-p 00005000 b3:14 321                            /system/bin/app_process64
+12-31 01:52:23.498 11142 11142 W art     : 7ffdd6b000-7ffe56a000 rw-p 00000000 00:00 0                              [stack]
+12-31 01:52:23.531 11142 11142 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-31 01:52:23.549 11142 11142 D @W_Jelansty: getSerialNumber = unknown
+12-31 01:52:23.571 11142 11142 I Radio-JNI: register_android_hardware_Radio DONE
+12-31 01:52:23.599 11142 11142 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-31 01:52:23.630   898  7687 I ActivityManager: Controller Pid : 11142
+12-31 01:52:23.638   898   909 D InputReader: K_lock
+12-31 01:52:23.638   898   909 D InputReader: SK_Lock_r
+12-31 01:52:23.638   898  1520 D InputReader: K_lock
+12-31 01:52:23.638   898  1520 D InputReader: SK_Lock_r
+12-31 01:52:23.638   898   908 D InputReader: K_lock
+12-31 01:52:23.638   898   908 D InputReader: SK_Lock_r
+12-31 01:52:23.639   898  1430 D InputReader: K_lock
+12-31 01:52:23.639   898  1430 D InputReader: SK_Lock_r
+12-31 01:52:23.639   898  2140 D InputReader: K_lock
+12-31 01:52:23.639   898  2140 D InputReader: SK_Lock_r
+12-31 01:52:23.639   898  2143 D InputReader: K_lock
+12-31 01:52:23.639   898  2143 D InputReader: SK_Lock_r
+12-31 01:52:23.639   898  1109 D InputReader: K_lock
+12-31 01:52:23.639   898  1109 D InputReader: SK_Lock_r
+12-31 01:52:23.639   898  1512 D InputReader: K_lock
+12-31 01:52:23.639   898  1512 D InputReader: SK_Lock_r
+12-31 01:52:23.642   898  7687 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.terra.installer/.MainActivity} from uid 2000 from pid 11142 on display 0
+12-31 01:52:23.642   898  7687 V WindowManager: Looking for focus: 7 = Window{90470fe u0 StatusBar}, flags=-2122055608, canReceive=false
+12-31 01:52:23.642   898  7687 V WindowManager: findFocusedWindow: Found new focus @ 3 = Window{268da84 u0 com.terra.installer/com.terra.installer.MainActivity}
+12-31 01:52:23.644   898  7687 D WindowManager: notifyActivityDrawnForKeyguard: waiting=false Callers=com.android.server.am.ActivityStackSupervisor.notifyActivityDrawnForKeyguard:440 com.android.server.am.ActivityStackSupervisor.startActivityUncheckedLocked:2507 com.android.server.am.ActivityStackSupervisor.startActivityLocked:1821 com.android.server.am.ActivityStackSupervisor.startActivityMayWait:1153 com.android.server.am.ActivityManagerService.startActivityAsUser:4204 
+12-31 01:52:23.645   898  2142 D SettingsInterface: putStringForUser, name = user_rotation, value = 0, for user : -2
+12-31 01:52:23.646   898  2142 V SettingsProvider: name : user_rotation callingUid : 1000
+12-31 01:52:23.646   898  2142 D SettingsInterface: putStringForUser, name = accelerometer_rotation, value = 0, for user : -2
+12-31 01:52:23.646   898  2142 V SettingsProvider: name : accelerometer_rotation callingUid : 1000
+12-31 01:52:23.646   898  2142 V SettingsProvider: System property sys.settings_system_version=70
+12-31 01:52:23.647   898   918 V SettingsProvider: packageValueForCallResult, name = incall_power_button_behavior, value : 2
+12-31 01:52:23.647   898   918 V SettingsProvider: packageValueForCallResult, name = wake_gesture_enabled, value : 1
+12-31 01:52:23.647   898   918 V SettingsProvider: packageValueForCallResult, name = user_rotation, value : 0
+12-31 01:52:23.648   898   918 V SettingsProvider: packageValueForCallResult, name = accelerometer_rotation, value : 0
+12-31 01:52:23.648   898   918 D SensorService: SensorDevice::activate: ident=0x7f77c0b3a0, handle=0x00000001, enabled=0, count=1
+12-31 01:52:23.648   898   918 D SensorService: disable index=0
+12-31 01:52:23.648   898   918 D SensorService: 	>>> actuating h/w activate handle=1 enabled=0
+12-31 01:52:23.648   898   918 D Sensors : activate handle =0, enable = 0
+12-31 01:52:23.648   898   918 E Sensors : handleToDriver handle(0)
+12-31 01:52:23.648   898   918 D Sensors : use new sensor index=2, mSensors[index](8ac68000)
+12-31 01:52:23.648   898   918 D Accel   : ACC enable: handle:0, en:0 
+12-31 01:52:23.648   898   918 D Accel   : path:/sys/class/misc/m_acc_misc/accactive 
+12-31 01:52:23.648  1057  1057 V SettingsInterface: invalidate [system]: current 70 != cached 69
+12-31 01:52:23.649   898  2142 V SettingsProvider: packageValueForCallResult, name = time_12_24, value : 24
+12-31 01:52:23.649   898  2143 D SettingsInterface: putStringForUser, name = accelerometer_rotation, value = 1, for user : -2
+12-31 01:52:23.649   898  2143 V SettingsProvider: name : accelerometer_rotation callingUid : 1000
+12-31 01:52:23.650  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.650   898   918 D Accel   : ACC enable(0) done
+12-31 01:52:23.650   898   918 D SensorService: ~SensorEventConnection(0x7f77c0b3a0)
+12-31 01:52:23.650  1057  1057 V SettingsInterface: invalidate [system]: current 71 != cached 70
+12-31 01:52:23.650   898  2143 V SettingsProvider: System property sys.settings_system_version=71
+12-31 01:52:23.651   898  7687 V SettingsProvider: packageValueForCallResult, name = time_12_24, value : 24
+12-31 01:52:23.652  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.652   898   918 D SensorService: 0 active sensors
+12-31 01:52:23.652  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.652   898   918 V SettingsProvider: packageValueForCallResult, name = screen_off_timeout, value : 15000
+12-31 01:52:23.652  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.652   898   918 V SettingsProvider: packageValueForCallResult, name = default_input_method, value : com.android.inputmethod.latin/.LatinIME
+12-31 01:52:23.652   898   918 V SettingsProvider: packageValueForCallResult, name = immersive_mode_confirmations, value : confirmed
+12-31 01:52:23.654   898  1109 I ActivityManager: Controller Pid : 0
+12-31 01:52:23.655   898   918 D InputReader: InputReader:: getSwitchState lock 
+12-31 01:52:23.655   898   918 D InputReader: InputReader::getStateLocked:: return 
+12-31 01:52:23.655 11142 11142 I art     : System.exit called, status: 0
+12-31 01:52:23.656 11142 11142 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-31 01:52:23.665   222  2113 I BufferQueueProducer: [StatusBar](this:0x7f7e7df400,id:9,api:1,p:1057,c:222) queueBuffer: fps=0.05 dur=21144.68 max=21144.68 min=21144.68
+12-31 01:52:23.678   898   918 V ActivityManager: locale: null, newConfig.locale: fr_FR, mConfiguration.locale: fr_FR
+12-31 01:52:23.678   898   918 V ActivityManager: java.lang.RuntimeException: here
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.am.ActivityManagerService.updateConfigurationLocked(ActivityManagerService.java:19033)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.am.ActivityManagerService.updateConfiguration(ActivityManagerService.java:19007)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.sendNewConfiguration(WindowManagerService.java:7558)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.updateRotationUnchecked(WindowManagerService.java:6912)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.updateRotation(WindowManagerService.java:6862)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager.updateRotation(PhoneWindowManager.java:6485)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager.updateSettings(PhoneWindowManager.java:1822)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager$SettingsObserver.onChange(PhoneWindowManager.java:752)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.database.ContentObserver.onChange(ContentObserver.java:130)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.database.ContentObserver.onChange(ContentObserver.java:145)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.database.ContentObserver$NotificationRunnable.run(ContentObserver.java:216)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.os.Handler.handleCallback(Handler.java:815)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.os.Handler.dispatchMessage(Handler.java:104)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.os.Looper.loop(Looper.java:207)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at android.os.HandlerThread.run(HandlerThread.java:61)
+12-31 01:52:23.678   898   918 V ActivityManager: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-31 01:52:23.680  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.681  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.681   898   918 V SettingsProvider: packageValueForCallResult, name = incall_power_button_behavior, value : 2
+12-31 01:52:23.681   898   918 V SettingsProvider: packageValueForCallResult, name = wake_gesture_enabled, value : 1
+12-31 01:52:23.681   898   918 V SettingsProvider: packageValueForCallResult, name = user_rotation, value : 0
+12-31 01:52:23.681   898   918 V SettingsProvider: packageValueForCallResult, name = accelerometer_rotation, value : 1
+12-31 01:52:23.682  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.682  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.682  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.683  1057  1057 D SettingsInterface:  from settings cache , name = time_12_24 , value = 24
+12-31 01:52:23.685   898   918 D SensorService: Calling batch handle==1 flags=0rate=66667000 timeout== 0
+12-31 01:52:23.685   898   918 D SensorService: SensorDevice::batch: ident=0x7f77c0b3a0, handle=0x00000001, flags=0, period_ns=66667000 timeout=0
+12-31 01:52:23.685   898   918 D SensorService: 	>>> curr_period=-1 min_period=66667000 curr_timeout=-1 min_timeout=0
+12-31 01:52:23.685   898   918 D SensorService: Calling activate on 1
+12-31 01:52:23.685   898   918 D SensorService: SensorDevice::activate: ident=0x7f77c0b3a0, handle=0x00000001, enabled=1, count=1
+12-31 01:52:23.686   898   918 D SensorService: enable index=0
+12-31 01:52:23.686   898   918 D SensorService: 	>>> actuating h/w activate handle=1 enabled=1
+12-31 01:52:23.686   898   918 D Sensors : activate handle =0, enable = 1
+12-31 01:52:23.686   898   918 E Sensors : handleToDriver handle(0)
+12-31 01:52:23.686   898   918 D Sensors : use new sensor index=2, mSensors[index](8ac68000)
+12-31 01:52:23.686   898   918 D Accel   : ACC enable: handle:0, en:1 
+12-31 01:52:23.686   898   918 D Accel   : path:/sys/class/misc/m_acc_misc/accactive 
+12-31 01:52:23.687   898   918 D Accel   : ACC enable(1) done
+12-31 01:52:23.687   898   918 D SensorService: 	>>> actuating h/w setDelay 1 66667000
+12-31 01:52:23.687   898   918 E Sensors : handleToDriver handle(0)
+12-31 01:52:23.687   898   918 D Accel   : setDelay: (handle=0, ns=66667000)
+12-31 01:52:23.687   898   918 E Sensors : new setDelay handle(0),ns(66667000)m, error(0), index(2)
+12-31 01:52:23.687   898   918 V SettingsProvider: packageValueForCallResult, name = screen_off_timeout, value : 15000
+12-31 01:52:23.687   898   918 V SettingsProvider: packageValueForCallResult, name = default_input_method, value : com.android.inputmethod.latin/.LatinIME
+12-31 01:52:23.687   898   918 V SettingsProvider: packageValueForCallResult, name = immersive_mode_confirmations, value : confirmed
+12-31 01:52:23.688   898   918 D InputReader: InputReader:: getSwitchState lock 
+12-31 01:52:23.689   898   918 D InputReader: InputReader::getStateLocked:: return 
+12-31 01:52:23.689   898   918 V ActivityManager: locale: null, newConfig.locale: fr_FR, mConfiguration.locale: fr_FR
+12-31 01:52:23.689   898   918 V ActivityManager: java.lang.RuntimeException: here
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.am.ActivityManagerService.updateConfigurationLocked(ActivityManagerService.java:19033)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.am.ActivityManagerService.updateConfiguration(ActivityManagerService.java:19007)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.sendNewConfiguration(WindowManagerService.java:7558)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.updateRotationUnchecked(WindowManagerService.java:6912)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.wm.WindowManagerService.updateRotation(WindowManagerService.java:6862)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager.updateRotation(PhoneWindowManager.java:6485)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager.updateSettings(PhoneWindowManager.java:1822)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.policy.PhoneWindowManager$SettingsObserver.onChange(PhoneWindowManager.java:752)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.database.ContentObserver.onChange(ContentObserver.java:130)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.database.ContentObserver.onChange(ContentObserver.java:145)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.database.ContentObserver$NotificationRunnable.run(ContentObserver.java:216)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.os.Handler.handleCallback(Handler.java:815)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.os.Handler.dispatchMessage(Handler.java:104)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.os.Looper.loop(Looper.java:207)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at android.os.HandlerThread.run(HandlerThread.java:61)
+12-31 01:52:23.689   898   918 V ActivityManager: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-31 01:52:24.437   334   334 D wifi2agps: scan result, found 5 APs
+12-31 01:52:24.437   334   334 D agps    : [WIFI2AGPS] wifi2agps_scanned
+12-31 01:52:24.439   332   431 D agps    : [agps][n][WIFI] wifi_scanned  count=1671 timestamp=33828398 num=5
+12-31 01:52:24.439  1545  1545 D wpa_supplicant: nl80211: Event message available
+12-31 01:52:24.439  1545  1545 D wpa_supplicant: nl80211: Ignored event (cmd=34) for foreign interface (ifindex 15 wdev 0x0)
+12-31 01:52:24.439  1545  1545 D wpa_supplicant: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+12-31 01:52:24.439  1545  1545 D wpa_supplicant: wlan0: nl80211: New scan results available
+12-31 01:52:24.440  1545  1545 D wpa_supplicant: nl80211: Scan probed for SSID ''
+12-31 01:52:24.440  1545  1545 D wpa_supplicant: nl80211: Scan included frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 5180 5200 5220 5240 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700
+12-31 01:52:24.440  1545  1545 D wpa_supplicant: wlan0: Event SCAN_RESULTS (3) received
+12-31 01:52:24.440  1545  1545 D wpa_supplicant: wlan0: Scan completed in 2.718447 seconds
+12-31 01:52:24.441  1545  1545 D wpa_supplicant: nl80211: Received scan results (4 BSSes)
+12-31 01:52:24.441  1545  1545 D wpa_supplicant: wlan0: BSS: Start scan result update 1671
+12-31 01:52:24.441  1545  1545 D wpa_supplicant: BSS: last_scan_res_used=4/32
+12-31 01:52:24.441  1545  1545 D wpa_supplicant: wlan0: Scan-only results received
+12-31 01:52:24.442   898  1587 D WifiHW  : [1] get event: IFNAME=wlan0 <3>CTRL-EVENT-SCAN-RESULTS 
+12-31 01:52:24.442   898  1587 D WifiHW  : [2] get event: IFNAME=wlan0 CTRL-EVENT-SCAN-RESULTS 
+12-31 01:52:24.442   898  1587 D WifiMonitor: Event [IFNAME=wlan0 CTRL-EVENT-SCAN-RESULTS ]
+12-31 01:52:24.442   898  1536 D WifiHAL : event received NL80211_CMD_NEW_SCAN_RESULTS
+12-31 01:52:24.445  1545  1545 D wpa_supplicant: CTRL_IFACE monitor sent successfully to /data/misc/wifi/sockets/wpa_ctrl_898-2\x00
+12-31 01:52:24.445  1545  1545 D wpa_supplicant: wlan0: Radio work 'scan'@0x7fa409d230 done in 2.731435 seconds
+12-31 01:52:24.446   898  1587 D WifiHW  : enter -->wifi_wait_on_socket buflen=2048
+12-31 01:52:24.447   898   991 D WifiStateMachine:  DisconnectedState (when=-1ms what=147461!SCAN_RESULTS_EVENT  rt=33828406/134371154 0 0 found=4 known=0 got=4 bcn=0 con=1
+12-31 01:52:24.449   898   991 D WifiStateMachine:  ConnectModeState (when=-3ms what=147461!SCAN_RESULTS_EVENT  rt=33828408/134371155 0 0 found=4 known=0 got=4 bcn=0 con=1
+12-31 01:52:24.449  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:24.450   898   909 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:24.450   898   909 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:24.450   898   909 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:24.453   318   838 D NetlinkEvent: clear RA flag done
+12-31 01:52:24.453   318   838 I Netd    : Get netlink event, ifname: wlan0 action: 5
+12-31 01:52:24.453   318   838 D SocketClient: SocketClient sendData done: 600 Iface linkstate wlan0 down
+12-31 01:52:24.453   898   987 D NetdConnector: RCV <- {600 Iface linkstate wlan0 down}
+12-31 01:52:24.454   898   922 D NetworkManagement: onEvent:600 Iface linkstate wlan0 down:5
+12-31 01:52:24.454   898   922 D Tethering: interfaceLinkStateChanged wlan0, false
+12-31 01:52:24.455   898   922 D Tethering: interfaceStatusChanged wlan0, false
+12-31 01:52:24.458  1545  1545 D wpa_supplicant: RTM_NEWLINK: ifi_index=15 ifname=wlan0 wext ifi_family=0 ifi_flags=0x1003 ([UP])
+12-31 01:52:24.459   898   991 D WifiStateMachine:  DriverStartedState (when=-13ms what=147461!SCAN_RESULTS_EVENT  rt=33828418/134371165 0 0 found=4 known=0 got=4 bcn=0 con=1
+12-31 01:52:24.461   898   991 D WifiStateMachine:  SupplicantStartedState (when=-14ms what=147461!SCAN_RESULTS_EVENT  rt=33828419/134371167 0 0 found=4 known=0 got=4 bcn=0 con=1
+12-31 01:52:24.461   898   991 D WifiStateMachine: [1 798 703 544 461 ms] noteScanEnd no scan source onTime=0
+12-31 01:52:24.461   898   991 D WifiHW  : enter -->wifi_send_command cmd=IFNAME=wlan0 BSS RANGE=0- MASK=0x29d87
+12-31 01:52:24.461  1545  1545 D wpa_supplicant: wlan0: Control interface command 'BSS RANGE=0- MASK=0x29d87'
+12-31 01:52:24.463   898   991 D WifiHW  : leave --> reply=id=459
+12-31 01:52:24.463   898   991 D WifiHW  : bssid=38:b5:c9:31:02:35
+12-31 01:52:24.463   898   991 D WifiHW  : freq=5180
+12-31 01:52:24.463   898   991 D WifiHW  : level=-57
+12-31 01:52:24.463   898   991 D WifiHW  : tsf=0000134371143727
+12-31 01:52:24.463   898   991 D WifiHW  : ie=000c4c697665626f782d3032333001088c1218243048606c0301240b05050001ffff07344652202401122801122c01123001123401133801133c01134001136401196801196c01197001197401197801197c011980011900200100c30502171717002d1aef0117fffffffffeffffffff1f000001000000000018e6e719003d1624050500000000000000000000000000000000000000dd180050f2020101840003a4000027a4000042435e0062322f0030140100000fac040100000fac040100000fac020000460502000000007f080100080200000040dd9a0050f204104a0001101044000102103b00010310470010333842354339f331f03233303338423510210008536167656d636f6d10230014536167656d636f6d46617374353635365f4f46521024000c53475f4c42465f312e322e31104200094941323331333046461054000800060050f20400011011000d4c697665626f78204669627265100800020006103c0001031049000600372a000120bf0cb279c33faaff0000aaff0000c005012a00fcffdd1e002686010300dd000000257201ce000601b061d321660000000000000000dd050026861401dd3b0026861538b5c93102350000000000000000000000000000000000000000000000
+12-31 01:52:24.463   898   991 D WifiNative-wlan0: scan result len: 4096
+12-31 01:52:24.465   898   991 D HS20    : HSNwk: 'NetworkInfo{mSSID='Livebox-E300', mHESSID=0, mBSSID=2037f03e92c1, mStationCount=2, mChannelUtilization=1, mCapacity=0, mAnt=Private, mInternet=false, mVenueGroup=null, mVenueType=null, mHSRelease=null, mAnqpDomainID=0, mAnqpOICount=0, mRoamingConsortiums=null}
+12-31 01:52:24.465   898   991 D WifiStateMachine: wifi setScanResults statecom.android.server.wifi.WifiStateMachine$DisconnectedState@4c07d1d sup_state=SCANNING debouncing=false mConnectionRequests=1 selection=<none> mNumScanResultsReturned 4 mScanResults 4
+12-31 01:52:24.465   898   991 E WifiConfigStore: setLastSelectedConfiguration -1
+12-31 01:52:24.465   898   991 D SettingsInterface:  from settings cache , name = network_scorer_app , value = null
+12-31 01:52:24.466   898   991 D WifiHW  : enter -->wifi_send_command cmd=IFNAME=wlan0 STATUS-NO_EVENTS
+12-31 01:52:24.466  1545  1545 D wpa_supplicant: wlan0: Control interface command 'STATUS-NO_EVENTS'
+12-31 01:52:24.466  1545  1545 D wpa_supplicant: EAPOL: EAP Session-Id not available
+12-31 01:52:24.466   898   991 D WifiHW  : leave --> reply=wpa_state=SCANNING
+12-31 01:52:24.466   898   991 D WifiHW  : p2p_device_address=02:92:fa:13:9c:01
+12-31 01:52:24.466   898   991 D WifiHW  : address=00:92:fa:13:9c:01
+12-31 01:52:24.466   898   991 D WifiHW  : uuid=716cc976-bb69-5cca-88dd-208c68bc3f34
+12-31 01:52:24.466   898   991 D WifiHW  : 
+12-31 01:52:24.466   898   991 D WifiAutoJoinController : Done attemptAutoJoin status=0
+12-31 01:52:24.466   898   991 E WifiConfigStore:  writeKnownNetworkHistory() num networks:1 needWrite=false
+12-31 01:52:24.467   898   991 E WifiStateMachine: mIsFullScanOngoing: true, mSendScanResultsBroadcast: false
+12-31 01:52:24.467   898   991 E WifiStateMachine: mWifiOnScanCount: 1670
+12-31 01:52:24.467   898   991 V ActivityManager: Broadcast: Intent { act=android.net.wifi.SCAN_RESULTS flg=0x4000010 (has extras) } ordered=false userid=-1 callerApp=ProcessRecord{d1d8253 898:system/1000}
+12-31 01:52:24.468   898   898 I WifiNotificationController: checkAndSetNotification, state:DISCONNECTED
+12-31 01:52:24.468   898   991 D WifiStateMachine:  DisconnectedState (when=-1ms what=131248!M_CMD_GET_CONNECTING_NETWORK_ID uid=1000  rt=33828428/134371175{ when=-1ms what=131248 target=com.android.internal.util.StateMachine$SmHandler } 0 0
+12-31 01:52:24.469   898   991 D WifiStateMachine:  ConnectModeState (when=-1ms what=131248!M_CMD_GET_CONNECTING_NETWORK_ID uid=1000  rt=33828428/134371175{ when=-1ms what=131248 target=com.android.internal.util.StateMachine$SmHandler } 0 0
+12-31 01:52:24.469   898   991 D WifiStateMachine:  DriverStartedState (when=-1ms what=131248!M_CMD_GET_CONNECTING_NETWORK_ID uid=1000  rt=33828428/134371176{ when=-1ms what=131248 target=com.android.internal.util.StateMachine$SmHandler } 0 0
+12-31 01:52:24.469   898   991 D WifiStateMachine:  SupplicantStartedState (when=-2ms what=131248!M_CMD_GET_CONNECTING_NETWORK_ID uid=1000  rt=33828429/134371176{ when=-2ms what=131248 target=com.android.internal.util.StateMachine$SmHandler } 0 0
+12-31 01:52:24.469   898   991 D WifiHW  : enter -->wifi_send_command cmd=IFNAME=wlan0 LIST_NETWORKS
+12-31 01:52:24.469  1545  1545 D wpa_supplicant: wlan0: Control interface command 'LIST_NETWORKS'
+12-31 01:52:24.470   898   991 D WifiHW  : leave --> reply=network id / ssid / bssid / flags
+12-31 01:52:24.470   898   991 D WifiHW  : 0	REDMI 17C 5G	any	
+12-31 01:52:24.470   898   991 D WifiHW  : 
+12-31 01:52:24.470   898   991 D WifiStateMachine: listStr:network id / ssid / bssid / flags
+12-31 01:52:24.470   898   991 D WifiStateMachine: 0	REDMI 17C 5G	any	
+12-31 01:52:24.471   898   991 D WifiStateMachine:  DisconnectedState (when=-1ms what=131131 arg1=1000!CMD_GET_CONFIGURED_NETWORKS uid=1000  rt=33828430/134371177 1000 0 num=1
+12-31 01:52:24.471   898   991 D WifiStateMachine:  ConnectModeState (when=-1ms what=131131 arg1=1000!CMD_GET_CONFIGURED_NETWORKS uid=1000  rt=33828430/134371178 1000 0 num=1
+12-31 01:52:24.471   898   898 D SettingsInterface:  from settings cache , name = network_scorer_app , value = null
+12-31 01:52:24.471   898   898 D AppOps  : noteOperation: allowing code 10 uid 1000 package android
+12-31 01:52:24.471   898   898 D WifiNotificationController: Connecting networkId:-1, isConnecting:false
+12-31 01:52:24.471   898   898 I WifiNotificationController: Open network num:0
+12-31 01:52:24.791 11041 11055 W GooglePlayServicesUtil: me.zhanghai.android.files requires Google Play services, but they are missing.
+12-31 01:52:24.794 11041 11055 W GoogleApiManager: The service for w75 is not available: p70{statusCode=SERVICE_UPDATING, resolution=null, message=null, clientMethodKey=null}
+12-31 01:52:24.801 11041 11055 W GooglePlayServicesUtil: me.zhanghai.android.files requires Google Play services, but they are missing.
+12-31 01:52:24.804 11041 11055 W GoogleApiManager: The service for w75 is not available: p70{statusCode=SERVICE_UPDATING, resolution=null, message=null, clientMethodKey=null}
+12-31 01:52:24.811 11041 11055 W GooglePlayServicesUtil: me.zhanghai.android.files requires Google Play services, but they are missing.
+12-31 01:52:24.812 11041 11055 W GoogleApiManager: The service for w75 is not available: p70{statusCode=SERVICE_UPDATING, resolution=null, message=null, clientMethodKey=null}
+12-31 01:52:25.239   222  1451 I BufferQueueProducer: [Load Average](this:0x7f7e7da400,id:11,api:1,p:1057,c:222) queueBuffer: fps=0.49 dur=2021.45 max=2021.45 min=2021.45
+12-31 01:52:25.251   222   222 I SurfaceFlinger: [Built-in Screen (type:0)] fps:1.490358,dur:2012.94,max:1541.18,min:32.82
+12-31 01:52:25.429   339   339 I thermal_repeater: select timeout
+12-31 01:52:25.451  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:25.452   898  7687 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:25.452   898  7687 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:25.452   898  7687 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:26.453  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:26.454   898  2142 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:26.454   898  2142 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:26.454   898  2142 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:27.250   222   244 I BufferQueueProducer: [Load Average](this:0x7f7e7da400,id:11,api:1,p:1057,c:222) queueBuffer: fps=0.50 dur=2010.45 max=2010.45 min=2010.45
+12-31 01:52:27.263   222   222 I SurfaceFlinger: [Built-in Screen (type:0)] fps:0.497013,dur:2012.02,max:2012.02,min:2012.02
+12-31 01:52:27.455  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:27.456   898  2143 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:27.457   898  2143 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:27.457   898  2143 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:28.458  1592  1600 I PerfService: PerfServiceNative_getPackName
+12-31 01:52:28.458   898  1109 I libPerfService: perfGetLastBoostPid 11108
+12-31 01:52:28.459   898  1109 D PerfServiceManager: [PerfService] getLastBoostPid 11108 
+12-31 01:52:28.459   898  1109 I libPerfService: perfGetLastBoostPid 11108

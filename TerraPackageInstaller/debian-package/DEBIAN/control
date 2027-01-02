@@ -1,0 +1,8 @@
+Package: terra-package-installer
+Version: 1.0.0
+Section: admin
+Priority: optional
+Architecture: all
+Maintainer: Terra Linux
+Description: Terra Package Installer
+ Application de gestion des paquets Terra Linux.

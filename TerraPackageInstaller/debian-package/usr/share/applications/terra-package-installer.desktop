@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Terra Package Installer
+Comment=Installer Terra Package Installer sur Android
+Exec=terra-package-installer
+Icon=terra-package-installer
+Terminal=true
+Type=Application
+Categories=System;PackageManager;

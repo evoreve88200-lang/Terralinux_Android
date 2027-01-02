@@ -1,0 +1,1 @@
+/home/terralinux/TerraLinuxAndroid_QEMU/native/deps/pcre2-10.45/src/pcre2_chartables.c.dist

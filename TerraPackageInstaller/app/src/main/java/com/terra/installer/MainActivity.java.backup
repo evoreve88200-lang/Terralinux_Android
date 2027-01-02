@@ -1,0 +1,71 @@
+package com.terra.installer;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.content.Intent;
+import android.net.Uri;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+
+public class MainActivity extends Activity {
+
+    private static final int APK_REQUEST = 100;
+    private static final int DEB_REQUEST = 200;
+
+    @Override
+    protected void onCreate(Bundle state) {
+        super.onCreate(state);
+
+        LinearLayout layout = new LinearLayout(this);
+        layout.setOrientation(LinearLayout.VERTICAL);
+        layout.setPadding(30, 40, 30, 30);
+
+        TextView title = new TextView(this);
+        title.setText("Terra Package Installer");
+        title.setTextSize(25);
+        layout.addView(title);
+
+        Button apk = new Button(this);
+        apk.setText("Installer un APK");
+        layout.addView(apk);
+
+        Button deb = new Button(this);
+        deb.setText("Installer un DEB");
+        layout.addView(deb);
+
+        apk.setOnClickListener(v -> selectFile(APK_REQUEST));
+        deb.setOnClickListener(v -> selectFile(DEB_REQUEST));
+
+        setContentView(layout);
+    }
+
+    private void selectFile(int request) {
+        Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+        intent.setType("*/*");
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        startActivityForResult(intent, request);
+    }
+
+    @Override
+    protected void onActivityResult(
+        int request, int result, Intent data) {
+
+        super.onActivityResult(request, result, data);
+
+        if (result != RESULT_OK || data == null) return;
+
+        Uri uri = data.getData();
+
+        if (request == APK_REQUEST) {
+            Intent install = new Intent(Intent.ACTION_INSTALL_PACKAGE);
+            install.setData(uri);
+            install.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            startActivity(install);
+        }
+
+        if (request == DEB_REQUEST) {
+            // Integration Debian à réaliser.
+        }
+    }
+}

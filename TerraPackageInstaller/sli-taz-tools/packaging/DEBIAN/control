@@ -1,0 +1,10 @@
+Package: terralinux-outils
+Version: 1.1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: bash, systemd-container, xserver-xephyr
+Maintainer: TerraLinux
+Description: TerraLinux SliTaz Tools avec bureau graphique JWM
+ Outils TerraLinux pour lancer SliTaz dans Xephyr
+ avec un environnement graphique JWM et XTerm.

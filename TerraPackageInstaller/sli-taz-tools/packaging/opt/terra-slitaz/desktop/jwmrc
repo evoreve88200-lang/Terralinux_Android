@@ -1,0 +1,16 @@
+<JWM>
+    <RootMenu onroot="12">
+        <Program label="Terminal">xterm</Program>
+        <Separator/>
+        <Program label="Actualiser le bureau">jwm -restart</Program>
+        <Exit label="Quitter TerraLinux"/>
+    </RootMenu>
+
+    <Desktops width="2" height="1"/>
+
+    <Tray x="0" y="-1" height="30">
+        <TaskList maxwidth="180"/>
+        <Pager/>
+        <Clock format="%H:%M"/>
+    </Tray>
+</JWM>
